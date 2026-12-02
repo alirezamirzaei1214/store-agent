@@ -1,0 +1,52 @@
+[
+  {
+    "order_id": "ORD-2024-001",
+    "customer": "Anna Schmidt",
+    "status": "delivered",
+    "items": [
+      {"product_id": "NW-JK-001", "name": "Aurora Wool Winter Coat", "qty": 1, "price_eur": 189.00},
+      {"product_id": "NW-AC-001", "name": "Merino Wool Beanie", "qty": 1, "price_eur": 24.50}
+    ],
+    "total_eur": 213.50,
+    "ordered_at": "2026-11-10",
+    "shipped_at": "2026-11-12",
+    "delivered_at": "2026-11-15"
+  },
+  {
+    "order_id": "ORD-2024-002",
+    "customer": "Luc Martin",
+    "status": "delivered",
+    "items": [
+      {"product_id": "NW-PN-001", "name": "Urban Slim Fit Jeans", "qty": 1, "price_eur": 69.00}
+    ],
+    "total_eur": 69.00,
+    "ordered_at": "2026-08-01",
+    "shipped_at": "2026-08-02",
+    "delivered_at": "2026-08-05",
+    "_note": "delivered long ago: return window expired (good for testing)"
+  },
+  {
+    "order_id": "ORD-2024-003",
+    "customer": "Sofia Rossi",
+    "status": "shipped",
+    "items": [
+      {"product_id": "NW-SH-001", "name": "Everyday Cotton T-Shirt", "qty": 3, "price_eur": 19.90}
+    ],
+    "total_eur": 59.70,
+    "ordered_at": "2026-11-25",
+    "shipped_at": "2026-11-26",
+    "delivered_at": null
+  },
+  {
+    "order_id": "ORD-2024-004",
+    "customer": "Jan de Vries",
+    "status": "processing",
+    "items": [
+      {"product_id": "NW-JK-002", "name": "Trailwind Lightweight Rain Jacket", "qty": 1, "price_eur": 79.90}
+    ],
+    "total_eur": 79.90,
+    "ordered_at": "2026-11-28",
+    "shipped_at": null,
+    "delivered_at": null
+  }
+]

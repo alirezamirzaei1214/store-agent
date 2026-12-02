@@ -1,0 +1,74 @@
+[
+  {
+    "id": "NW-JK-001",
+    "name": "Aurora Wool Winter Coat",
+    "category": "jackets",
+    "price_eur": 189.00,
+    "stock": 12,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "features": ["wool blend", "water resistant", "removable hood", "made in Portugal"]
+  },
+  {
+    "id": "NW-JK-002",
+    "name": "Trailwind Lightweight Rain Jacket",
+    "category": "jackets",
+    "price_eur": 79.90,
+    "stock": 34,
+    "sizes": ["S", "M", "L", "XL"],
+    "features": ["waterproof", "packable", "recycled nylon"]
+  },
+  {
+    "id": "NW-SH-001",
+    "name": "Everyday Cotton T-Shirt",
+    "category": "shirts",
+    "price_eur": 19.90,
+    "stock": 120,
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "features": ["100% organic cotton", "unisex", "machine washable"]
+  },
+  {
+    "id": "NW-SH-002",
+    "name": "Oxford Button-Down Shirt",
+    "category": "shirts",
+    "price_eur": 45.00,
+    "stock": 0,
+    "sizes": ["S", "M", "L"],
+    "features": ["oxford weave", "slim fit", "non-iron"]
+  },
+  {
+    "id": "NW-PN-001",
+    "name": "Urban Slim Fit Jeans",
+    "category": "pants",
+    "price_eur": 69.00,
+    "stock": 25,
+    "sizes": ["W28", "W30", "W32", "W34", "W36"],
+    "features": ["stretch denim", "slim fit", "mid rise"]
+  },
+  {
+    "id": "NW-PN-002",
+    "name": "Comfort Chino Trousers",
+    "category": "pants",
+    "price_eur": 55.00,
+    "stock": 18,
+    "sizes": ["W30", "W32", "W34"],
+    "features": ["cotton twill", "elastic waistband", "wrinkle resistant"]
+  },
+  {
+    "id": "NW-AC-001",
+    "name": "Merino Wool Beanie",
+    "category": "accessories",
+    "price_eur": 24.50,
+    "stock": 40,
+    "sizes": ["One Size"],
+    "features": ["merino wool", "unisex", "handmade in Ireland"]
+  },
+  {
+    "id": "NW-AC-002",
+    "name": "Leather Belt Classic",
+    "category": "accessories",
+    "price_eur": 35.00,
+    "stock": 9,
+    "sizes": ["90cm", "95cm", "100cm", "105cm"],
+    "features": ["full grain leather", "brushed steel buckle"]
+  }
+]
